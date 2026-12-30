@@ -1,0 +1,370 @@
+[
+  {
+    "raw_output": " [\n  {\n    \"id\": \"nuxt-prisma-local\",\n    \"name\": \"Nuxt + Prisma + SQLite 全栈方案\",\n    \"architecture\": \"ssr\",\n    \"frontend_framework\": \"Nuxt 3\",\n    \"backend_framework\": \"Nitro + Prisma\",\n    \"database\": \"SQLite\",\n    \"ui_library\": \"Tailwind CSS\",\n    \"build_tool\": \"Nuxt\",\n    \"deployment\": \"local\",\n    \"reason\": \"博客需要文章发布和评论功能，全栈本地开发支持完整CRUD\",\n    \"pros\": [\"全栈本地开发\", \"Prisma类型安全\", \"SQLite无需外部服务\", \"内置文章管理\"],\n    \"cons\": [\"SQLite不适合高并发\"],\n    \"local_preview\": true,\n    \"external_services\": [],\n    ",
+    "output_length": 1553,
+    "is_valid_json": true,
+    "has_three_options": true,
+    "option_ids_match": true,
+    "has_required_fields": true,
+    "errors": [],
+    "parsed_options": [
+      {
+        "id": "nuxt-prisma-local",
+        "name": "Nuxt + Prisma + SQLite 全栈方案",
+        "architecture": "ssr",
+        "frontend_framework": "Nuxt 3",
+        "backend_framework": "Nitro + Prisma",
+        "database": "SQLite",
+        "ui_library": "Tailwind CSS",
+        "build_tool": "Nuxt",
+        "deployment": "local",
+        "reason": "博客需要文章发布和评论功能，全栈本地开发支持完整CRUD",
+        "pros": [
+          "全栈本地开发",
+          "Prisma类型安全",
+          "SQLite无需外部服务",
+          "内置文章管理"
+        ],
+        "cons": [
+          "SQLite不适合高并发"
+        ],
+        "local_preview": true,
+        "external_services": [],
+        "preview_note": "本地完整预览，端口5000"
+      },
+      {
+        "id": "nuxt-static-local",
+        "name": "Nuxt 纯前端静态方案",
+        "architecture": "static",
+        "frontend_framework": "Nuxt 3",
+        "backend_framework": "none",
+        "database": "none",
+        "ui_library": "Tailwind CSS",
+        "build_tool": "Nuxt",
+        "deployment": "local",
+        "reason": "静态博客方案，适合预渲染文章展示，评论可对接第三方服务",
+        "pros": [
+          "纯静态部署",
+          "开发简单",
+          "加载速度快",
+          "SEO友好"
+        ],
+        "cons": [
+          "无后端功能",
+          "需要对接外部API",
+          "文章发布需静态构建"
+        ],
+        "local_preview": true,
+        "external_services": [],
+        "preview_note": "本地静态预览，端口5000"
+      },
+      {
+        "id": "astro-local",
+        "name": "Astro 静态站点方案",
+        "architecture": "static",
+        "frontend_framework": "Astro 4",
+        "backend_framework": "none",
+        "database": "none",
+        "ui_library": "Tailwind CSS",
+        "build_tool": "Astro",
+        "deployment": "local",
+        "reason": "内容型博客首选，岛屿架构实现极简风格与高性能",
+        "pros": [
+          "性能极佳",
+          "岛屿架构优化",
+          "适合内容型网站",
+          "极简主题完美契合"
+        ],
+        "cons": [
+          "动态功能需对接外部服务",
+          "文章发布需重新构建"
+        ],
+        "local_preview": true,
+        "external_services": [],
+        "preview_note": "本地静态预览，端口5000"
+      }
+    ],
+    "score": 100,
+    "model": "Kimi-K2.5",
+    "elapsed_seconds": 10.1,
+    "status": "success"
+  },
+  {
+    "raw_output": "[\n  {\n    \"id\": \"nuxt-prisma-local\",\n    \"name\": \"Nuxt + Prisma + SQLite 全栈方案\",\n    \"architecture\": \"ssr\",\n    \"frontend_framework\": \"Nuxt 3\",\n    \"backend_framework\": \"Nitro + Prisma\",\n    \"database\": \"SQLite\",\n    \"ui_library\": \"Tailwind CSS\",\n    \"build_tool\": \"Nuxt\",\n    \"deployment\": \"local\",\n    \"reason\": \"全栈本地开发，Prisma ORM简化文章发布与评论管理\",\n    \"pros\": [\"全栈本地开发\", \"Prisma类型安全\", \"SQLite无需外部服务\"],\n    \"cons\": [\"SQLite不适合高并发\"],\n    \"local_preview\": true,\n    \"external_services\": [],\n    \"preview_no",
+    "output_length": 1480,
+    "is_valid_json": true,
+    "has_three_options": true,
+    "option_ids_match": true,
+    "has_required_fields": true,
+    "errors": [],
+    "parsed_options": [
+      {
+        "id": "nuxt-prisma-local",
+        "name": "Nuxt + Prisma + SQLite 全栈方案",
+        "architecture": "ssr",
+        "frontend_framework": "Nuxt 3",
+        "backend_framework": "Nitro + Prisma",
+        "database": "SQLite",
+        "ui_library": "Tailwind CSS",
+        "build_tool": "Nuxt",
+        "deployment": "local",
+        "reason": "全栈本地开发，Prisma ORM简化文章发布与评论管理",
+        "pros": [
+          "全栈本地开发",
+          "Prisma类型安全",
+          "SQLite无需外部服务"
+        ],
+        "cons": [
+          "SQLite不适合高并发"
+        ],
+        "local_preview": true,
+        "external_services": [],
+        "preview_note": "本地完整预览，端口5000"
+      },
+      {
+        "id": "nuxt-static-local",
+        "name": "Nuxt 纯前端静态方案",
+        "architecture": "static",
+        "frontend_framework": "Nuxt 3",
+        "backend_framework": "none",
+        "database": "none",
+        "ui_library": "Tailwind CSS",
+        "build_tool": "Nuxt",
+        "deployment": "local",
+        "reason": "纯静态部署，适合极简主义博客展示",
+        "pros": [
+          "纯静态部署",
+          "开发简单",
+          "加载速度快"
+        ],
+        "cons": [
+          "无后端功能",
+          "需要对接外部API"
+        ],
+        "local_preview": true,
+        "external_services": [],
+        "preview_note": "本地静态预览，端口5000"
+      },
+      {
+        "id": "astro-local",
+        "name": "Astro 静态站点方案",
+        "architecture": "static",
+        "frontend_framework": "Astro 4",
+        "backend_framework": "none",
+        "database": "none",
+        "ui_library": "Tailwind CSS",
+        "build_tool": "Astro",
+        "deployment": "local",
+        "reason": "性能极佳，岛屿架构非常适合内容型博客",
+        "pros": [
+          "性能极佳",
+          "岛屿架构优化",
+          "适合内容型网站"
+        ],
+        "cons": [
+          "动态功能需对接外部服务"
+        ],
+        "local_preview": true,
+        "external_services": [],
+        "preview_note": "本地静态预览，端口5000"
+      }
+    ],
+    "score": 100,
+    "model": "GLM-5-Turbo",
+    "elapsed_seconds": 4.89,
+    "status": "success"
+  },
+  {
+    "raw_output": "<think>\n用户要求我根据需求分析结果生成恰好3个本地预览方案。我需要按照系统提示中的格式输出，不包含markdown代码块，只输出纯JSON数组。\n\n让我检查三个方案：\n\n方案1：Nuxt + Prisma + SQLite 全栈方案 - SSG架构\n方案2：Nuxt 纯前端静态方案 - 静态架构\n方案3：Astro 静态站点方案 - 静态架构\n\n根据用户的需求，这是一个blog项目，有文章发布和评论功能。让我微调一下reason字段使其更符合项目类型。\n\n输出纯JSON数组。\n</think>\n\n[\n  {\n    \"id\": \"nuxt-prisma-local\",\n    \"name\": \"Nuxt + Prisma + SQLite 全栈方案\",\n    \"architecture\": \"ssr\",\n    \"frontend_framework\": \"Nuxt 3\",\n    \"backend_framework\": \"Nitro + Prisma\",\n    \"database\": \"SQLite\",\n    \"ui_library\": \"Tailwind CSS\",",
+    "output_length": 1814,
+    "is_valid_json": false,
+    "has_three_options": false,
+    "option_ids_match": false,
+    "has_required_fields": false,
+    "errors": [
+      "JSON解析失败: Expecting value: line 1 column 1 (char 0)"
+    ],
+    "score": 0,
+    "model": "MiniMax-M2.7",
+    "elapsed_seconds": 9.52,
+    "status": "success"
+  },
+  {
+    "raw_output": "[\n  {\n    \"id\": \"nuxt-prisma-local\",\n    \"name\": \"Nuxt + Prisma + SQLite 全栈方案\",\n    \"architecture\": \"ssr\",\n    \"frontend_framework\": \"Nuxt 3\",\n    \"backend_framework\": \"Nitro + Prisma\",\n    \"database\": \"SQLite\",\n    \"ui_library\": \"Tailwind CSS\",\n    \"build_tool\": \"Nuxt\",\n    \"deployment\": \"local\",\n    \"reason\": \"适合博客系统，支持文章发布与评论功能的本地全栈开发\",\n    \"pros\": [\"全栈本地开发\", \"Prisma 类型安全\", \"SQLite 无需外部服务\", \"原生支持动态内容管理\"],\n    \"cons\": [\"SQLite 不适合高并发\"],\n    \"local_preview\": true,\n    \"external_services\": [],\n ",
+    "output_length": 1568,
+    "is_valid_json": true,
+    "has_three_options": true,
+    "option_ids_match": true,
+    "has_required_fields": true,
+    "errors": [],
+    "parsed_options": [
+      {
+        "id": "nuxt-prisma-local",
+        "name": "Nuxt + Prisma + SQLite 全栈方案",
+        "architecture": "ssr",
+        "frontend_framework": "Nuxt 3",
+        "backend_framework": "Nitro + Prisma",
+        "database": "SQLite",
+        "ui_library": "Tailwind CSS",
+        "build_tool": "Nuxt",
+        "deployment": "local",
+        "reason": "适合博客系统，支持文章发布与评论功能的本地全栈开发",
+        "pros": [
+          "全栈本地开发",
+          "Prisma 类型安全",
+          "SQLite 无需外部服务",
+          "原生支持动态内容管理"
+        ],
+        "cons": [
+          "SQLite 不适合高并发"
+        ],
+        "local_preview": true,
+        "external_services": [],
+        "preview_note": "本地完整预览，端口 5000"
+      },
+      {
+        "id": "nuxt-static-local",
+        "name": "Nuxt 纯前端静态方案",
+        "architecture": "static",
+        "frontend_framework": "Nuxt 3",
+        "backend_framework": "none",
+        "database": "none",
+        "ui_library": "Tailwind CSS",
+        "build_tool": "Nuxt",
+        "deployment": "local",
+        "reason": "适合展示型博客，需对接外部 CMS 或 API 实现文章发布与评论",
+        "pros": [
+          "纯静态部署",
+          "开发简单",
+          "加载速度快",
+          "极简风格易实现"
+        ],
+        "cons": [
+          "无后端功能",
+          "需要对接外部 API",
+          "动态交互受限"
+        ],
+        "local_preview": true,
+        "external_services": [],
+        "preview_note": "本地静态预览，端口 5000"
+      },
+      {
+        "id": "astro-local",
+        "name": "Astro 静态站点方案",
+        "architecture": "static",
+        "frontend_framework": "Astro 4",
+        "backend_framework": "none",
+        "database": "none",
+        "ui_library": "Tailwind CSS",
+        "build_tool": "Astro",
+        "deployment": "local",
+        "reason": "性能极佳的内容型博客方案，适合以阅读为主的技术日记",
+        "pros": [
+          "性能极佳",
+          "岛屿架构优化",
+          "适合内容型网站",
+          "极简主题完美契合"
+        ],
+        "cons": [
+          "动态功能需对接外部服务",
+          "复杂交互需额外配置"
+        ],
+        "local_preview": true,
+        "external_services": [],
+        "preview_note": "本地静态预览，端口 5000"
+      }
+    ],
+    "score": 100,
+    "model": "Qwen3.5-Plus",
+    "elapsed_seconds": 11.73,
+    "status": "success"
+  },
+  {
+    "raw_output": "[\n  {\n    \"id\": \"nuxt-prisma-local\",\n    \"name\": \"Nuxt + Prisma + SQLite 全栈博客方案\",\n    \"architecture\": \"ssr\",\n    \"frontend_framework\": \"Nuxt 3\",\n    \"backend_framework\": \"Nitro + Prisma\",\n    \"database\": \"SQLite\",\n    \"ui_library\": \"Tailwind CSS\",\n    \"build_tool\": \"Nuxt\",\n    \"deployment\": \"local\",\n    \"reason\": \"全栈本地开发，支持文章发布和评论功能，Prisma ORM简化数据库操作\",\n    \"pros\": [\"全栈本地开发\", \"Prisma类型安全\", \"SQLite无需外部服务\", \"支持文章发布和评论\"],\n    \"cons\": [\"SQLite不适合高并发\"],\n    \"local_preview\": true,\n    \"external_service",
+    "output_length": 1528,
+    "is_valid_json": true,
+    "has_three_options": true,
+    "option_ids_match": true,
+    "has_required_fields": true,
+    "errors": [],
+    "parsed_options": [
+      {
+        "id": "nuxt-prisma-local",
+        "name": "Nuxt + Prisma + SQLite 全栈博客方案",
+        "architecture": "ssr",
+        "frontend_framework": "Nuxt 3",
+        "backend_framework": "Nitro + Prisma",
+        "database": "SQLite",
+        "ui_library": "Tailwind CSS",
+        "build_tool": "Nuxt",
+        "deployment": "local",
+        "reason": "全栈本地开发，支持文章发布和评论功能，Prisma ORM简化数据库操作",
+        "pros": [
+          "全栈本地开发",
+          "Prisma类型安全",
+          "SQLite无需外部服务",
+          "支持文章发布和评论"
+        ],
+        "cons": [
+          "SQLite不适合高并发"
+        ],
+        "local_preview": true,
+        "external_services": [],
+        "preview_note": "本地完整预览，端口5000"
+      },
+      {
+        "id": "nuxt-static-local",
+        "name": "Nuxt 纯前端静态博客方案",
+        "architecture": "static",
+        "frontend_framework": "Nuxt 3",
+        "backend_framework": "none",
+        "database": "none",
+        "ui_library": "Tailwind CSS",
+        "build_tool": "Nuxt",
+        "deployment": "local",
+        "reason": "纯静态部署，适合极简风格博客展示",
+        "pros": [
+          "纯静态部署",
+          "开发简单",
+          "加载速度快",
+          "适合内容展示"
+        ],
+        "cons": [
+          "无后端功能",
+          "评论需对接外部服务"
+        ],
+        "local_preview": true,
+        "external_services": [],
+        "preview_note": "本地静态预览，端口5000"
+      },
+      {
+        "id": "astro-local",
+        "name": "Astro 静态博客方案",
+        "architecture": "static",
+        "frontend_framework": "Astro 4",
+        "backend_framework": "none",
+        "database": "none",
+        "ui_library": "Tailwind CSS",
+        "build_tool": "Astro",
+        "deployment": "local",
+        "reason": "性能极佳，岛屿架构适合内容型博客",
+        "pros": [
+          "性能极佳",
+          "岛屿架构优化",
+          "适合内容型网站",
+          "Markdown支持好"
+        ],
+        "cons": [
+          "动态功能需对接外部服务"
+        ],
+        "local_preview": true,
+        "external_services": [],
+        "preview_note": "本地静态预览，端口5000"
+      }
+    ],
+    "score": 100,
+    "model": "Doubao-Seed-2.0-Code",
+    "elapsed_seconds": 15.48,
+    "status": "success"
+  }
+]
